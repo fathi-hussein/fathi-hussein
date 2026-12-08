@@ -1,16 +1,25 @@
-## Hi there 👋
+# Heyyy, I'm Fathiya! 🌷
 
-<!--
-**fathi-hussein/fathi-hussein** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my little corner of GitHub!
 
-Here are some ideas to get you started:
+A few things about me:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Learning, building, and occasionally wondering why my code hates me.
+- 💡 Full of ideas. Not enough hours in a day.
+- ☕ Powered by curiosity and a questionable amount of determination.
+- 🐛 Bugs and I have a complicated relationship.
+- 🎨 I love pretty things, especially pretty interfaces.
+- 🚀 Currently turning random ideas into real projects.
+- 😂 I take my dreams seriously, but not myself all the time.
+
+### Currently up to...
+- Building things.
+- Learning new things.
+- Starting projects and promising myself I'll finish them.
+- Trying to convince my code to cooperate.
+
+### A little reminder 💗
+
+*Still growing, still figuring things out, and having fun along the way.*
+
+Thanks for stopping by! Don't forget to look around. 👀
